@@ -1,0 +1,61 @@
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#020617;
+font-family:Arial;
+color:white;
+}
+
+.hero{
+text-align:center;
+}
+
+.titulo{
+font-size:40px;
+margin-bottom:40px;
+}
+
+/* BOTON BASE */
+.boton{
+width:260px;
+padding:18px;
+border:2px solid #38bdf8;
+border-radius:12px;
+cursor:pointer;
+overflow:hidden;
+transition:all 0.4s ease;
+background:#020617;
+}
+
+/* TEXTO PRINCIPAL */
+.texto{
+display:block;
+font-size:22px;
+font-weight:bold;
+text-align:center;
+}
+
+/* DESCRIPCION OCULTA */
+.descripcion{
+opacity:0;
+max-height:0;
+margin-top:0;
+transition:all 0.4s ease;
+color:#cbd5f5;
+}
+
+/* 🔥 HOVER — EL BOTON SE AGRANDA */
+.boton:hover{
+background:#0f172a;
+box-shadow:0 0 20px #38bdf8;
+}
+
+/* SE EXPANDE HACIA ABAJO */
+.boton:hover .descripcion{
+opacity:1;
+max-height:150px;
+margin-top:15px;
+}
